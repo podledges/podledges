@@ -1,19 +1,15 @@
 {
-  "today": "2026-11-29",
-  "retrieved_at": "2026-11-29T16:58:32.055489Z",
+  "today": "2026-11-30",
+  "retrieved_at": "2026-11-30T08:37:54.069210Z",
   "source": "GitHub GraphQL contribution calendar; owner-authenticated, private-inclusive",
   "current_streak": {
-    "days": 4,
-    "start": "2026-11-25",
-    "end": "2026-11-28"
+    "days": 1,
+    "start": "2026-11-30",
+    "end": "2026-11-30"
   },
   "longest_ever": null,
   "chart": {
     "daily": [
-      {
-        "date": "2026-11-16",
-        "count": 0
-      },
       {
         "date": "2026-11-17",
         "count": 7
@@ -65,8 +61,12 @@
       {
         "date": "2026-11-29",
         "count": 0
+      },
+      {
+        "date": "2026-11-30",
+        "count": 2
       }
     ],
-    "total": 92
+    "total": 94
   }
 }
