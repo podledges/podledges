@@ -1,6 +1,6 @@
 {
-  "today": "2026-12-07",
-  "retrieved_at": "2026-12-07T08:28:45.453345Z",
+  "today": "2026-12-08",
+  "retrieved_at": "2026-12-08T05:07:00.263454Z",
   "source": "GitHub GraphQL contribution calendar; owner-authenticated, private-inclusive",
   "current_streak": {
     "days": 0,
@@ -10,10 +10,6 @@
   "longest_ever": null,
   "chart": {
     "daily": [
-      {
-        "date": "2026-11-24",
-        "count": 0
-      },
       {
         "date": "2026-11-25",
         "count": 1
@@ -64,6 +60,10 @@
       },
       {
         "date": "2026-12-07",
+        "count": 0
+      },
+      {
+        "date": "2026-12-08",
         "count": 0
       }
     ],
